@@ -1,0 +1,8 @@
+# Laufzeit: KEINE externen Abhängigkeiten.
+# lohnsteuer2026.py ist reiner Python-Code, das Web-Frontend nutzt nur die stdlib.
+
+# Nur für die Generierung der Engine (einmalig, siehe scripts/generate_engine.sh):
+lstgen>=0.7
+
+# Nur für die Entwicklung / Tests:
+pytest>=7

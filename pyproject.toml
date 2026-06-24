@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pauschalierung40"
+version = "1.0.0"
+description = "Lohnsteuerpauschalierung sonstiger Bezüge nach § 40 Abs. 1 EStG (z. B. bKV)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []  # Laufzeit ohne externe Abhängigkeiten
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "lstgen>=0.7"]
+
+[project.scripts]
+pauschalierung40 = "pauschalierung40.cli:main"
+
+[tool.setuptools]
+packages = ["pauschalierung40"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
